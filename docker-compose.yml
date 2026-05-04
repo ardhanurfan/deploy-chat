@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  deploy-chat:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      # Mount service account key for Google Auth (used to post back to Chat)
+      - ./service-account.json:/app/service-account.json:ro
+    environment:
+      GOOGLE_APPLICATION_CREDENTIALS: /app/service-account.json
+    restart: unless-stopped
