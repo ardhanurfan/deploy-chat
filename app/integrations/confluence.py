@@ -11,19 +11,19 @@ from app.config import get_settings
 # ---------------------------------------------------------------------------
 # Real team member account IDs (used for @mentions in approval checkboxes)
 # ---------------------------------------------------------------------------
-_QA_AKMAR        = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
-_QA_RITA         = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
-_QA_NURMISARI    = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"       # optional
-_EM_OKFRIANSYAH  = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
-_PROD_APRINAWATI = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
-_PROD_RESTU      = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
+# _QA_AKMAR        = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
+# _QA_RITA         = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
+# _QA_NURMISARI    = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"       # optional
+# _EM_OKFRIANSYAH  = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
+# _PROD_APRINAWATI = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
+# _PROD_RESTU      = "712020:ff266fd0-99d2-4f27-bcea-677d3bb4980c"
 
-# _QA_AKMAR        = "5b2c6fd3d85e5b59b067520c"
-# _QA_RITA         = "712020:35fb42fb-8c1e-4906-91e1-c6977583e5ac"
-# _QA_NURMISARI    = "62b004dc84d73c72016618be"       # optional
-# _EM_OKFRIANSYAH  = "6253b068cdc240007049d28e"
-# _PROD_APRINAWATI = "60b4968448b8950069495804"
-# _PROD_RESTU      = "712020:41e39d8c-a76b-4201-92a0-5cbdcdc5dfa8"
+_QA_AKMAR        = "5b2c6fd3d85e5b59b067520c"
+_QA_RITA         = "712020:35fb42fb-8c1e-4906-91e1-c6977583e5ac"
+_QA_NURMISARI    = "62b004dc84d73c72016618be"       # optional
+_EM_OKFRIANSYAH  = "6253b068cdc240007049d28e"
+_PROD_APRINAWATI = "60b4968448b8950069495804"
+_PROD_RESTU      = "712020:41e39d8c-a76b-4201-92a0-5cbdcdc5dfa8"
 
 # Atlassian Cloud ID for jurnal.atlassian.net (used in Jira datasource smart links)
 _CLOUD_ID  = "a3bbc8c1-dff1-447e-8d87-2faba3380518"
@@ -183,8 +183,7 @@ def build_release_page_storage(
     n_svc = len(services)
 
     release_docs_link = (
-        '<a href="https://docs.google.com/spreadsheets/d/'
-        '1UvGtYjKblkkHyViWIX8_VD1Ja-7kPX-FQIh6d36UVig/edit?gid=0#gid=0">Release Docs</a>'
+        '<a href="https://odp.mekari.io/dashboard/release-version">ODP Release Docs</a>'
     )
 
     # Pre Deployment: 3 pre-check rows
